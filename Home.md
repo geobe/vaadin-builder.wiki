@@ -1,4 +1,4 @@
 # Index to VaadinBuilder Documentation
 
-* GroovyDoc
+* [GroovyDoc](https://geobe.github.io/vaadin-builder-doc/)
 * VaadinBuilder Pseudomethods and Their Properties
