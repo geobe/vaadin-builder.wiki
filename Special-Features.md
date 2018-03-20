@@ -8,7 +8,7 @@ In Vaadin, component alignment in its containing parent container and its cell p
 
 ## Adding Additional Components
 To add additional components to the VaadinBuilder, use the methods
-* `addCustomContainer(String name, String fqn)`
-* `addCustomField(String name, String fqn)`
+* [`addCustomContainer(String name, String fqn)`](https://geobe.github.io/vaadin-builder-doc/de/geobe/util/vaadin/builder/VaadinBuilder.html#addCustomContainer(java.lang.String,%20java.lang.String))
+* [`addCustomField(String name, String fqn)`](https://geobe.github.io/vaadin-builder-doc/de/geobe/util/vaadin/builder/VaadinBuilder.html#addCustomField(java.lang.String,%20java.lang.String))
 
 for adding container and field components. Then your components can be used like all built-in components for UI tree generation. All component properties with `setXxx(...)` or `addXxx(...)` methods and zero or one parameter can be set by the builder.
