@@ -1,0 +1,7 @@
+h2. A simple Textile Demo with nice tables
+
+|^.
+|_. Wuff|_. Wau|
+|-.
+|\2 Bello|
+
