@@ -1,5 +1,5 @@
 h2. A simple Textile Demo with nice tables
 
-|_. Wuff|_. Wau|
-|\2=. Bello|
+|_. Wuff|_\2. Wau|
+|>. Bello|=. Bella|{color:red}. Ruffi|
 
