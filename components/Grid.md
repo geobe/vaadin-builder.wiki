@@ -5,8 +5,8 @@
 grid || [Grid](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/Grid.html) 
 ----|----|----
 __Property__ | __Value Type__ | __Vaadin Doc__
-column | String | [addColumn](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#addColumn-java.lang.String-)
 column | [interface ValueProvider](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/data/ValueProvider.html) | [addColumn](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#addColumn-com.vaadin.data.ValueProvider-)
+column | String | [addColumn](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#addColumn-java.lang.String-)
 columnReorderListener | [interface ColumnReorderListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/ui/components/grid/ColumnReorderListener.html) | [addColumnReorderListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#addColumnReorderListener-com.vaadin.ui.components.grid.ColumnReorderListener-)
 columnResizeListener | [interface ColumnResizeListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/ui/components/grid/ColumnResizeListener.html) | [addColumnResizeListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#addColumnResizeListener-com.vaadin.ui.components.grid.ColumnResizeListener-)
 columnVisibilityChangeListener | [interface ColumnVisibilityChangeListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/ui/components/grid/ColumnVisibilityChangeListener.html) | [addColumnVisibilityChangeListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#addColumnVisibilityChangeListener-com.vaadin.ui.components.grid.ColumnVisibilityChangeListener-)
@@ -18,8 +18,8 @@ itemClickListener | [interface ItemClickListener](https://vaadin.com/download/re
 selectionListener | [interface SelectionListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/event/selection/SelectionListener.html) | [addSelectionListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#addSelectionListener-com.vaadin.event.selection.SelectionListener-)
 sortListener | [interface SortListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/event/SortEvent.SortListener.html) | [addSortListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#addSortListener-com.vaadin.event.SortEvent.SortListener-)
 bodyRowHeight | double | [setBodyRowHeight](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setBodyRowHeight-double-)
-columnOrder | [java.lang.String] | [setColumnOrder](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setColumnOrder-java.lang.String...-)
 columnOrder | [com.vaadin.ui.Grid.Column] | [setColumnOrder](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setColumnOrder-com.vaadin.ui.Grid.Column...-)
+columnOrder | [java.lang.String] | [setColumnOrder](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setColumnOrder-java.lang.String...-)
 columnReorderingAllowed | boolean | [setColumnReorderingAllowed](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setColumnReorderingAllowed-boolean-)
 columnResizeMode | ColumnResizeMode | [setColumnResizeMode](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setColumnResizeMode-com.vaadin.shared.ui.grid.ColumnResizeMode-)
 columns | [java.lang.String] | [setColumns](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setColumns-java.lang.String...-)

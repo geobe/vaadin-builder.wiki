@@ -18,8 +18,8 @@ valueChangeListener | [interface ValueChangeListener](https://vaadin.com/downloa
 itemCaptionGenerator | [interface ItemCaptionGenerator](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/ui/ItemCaptionGenerator.html) | [setItemCaptionGenerator](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractMultiSelect.html#setItemCaptionGenerator-com.vaadin.ui.ItemCaptionGenerator-)
 readOnly | boolean | [setReadOnly](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractMultiSelect.html#setReadOnly-boolean-)
 requiredIndicatorVisible | boolean | [setRequiredIndicatorVisible](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractMultiSelect.html#setRequiredIndicatorVisible-boolean-)
-value | Object | [setValue](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractMultiSelect.html#setValue-java.lang.Object-)
 value | interface java.util.Set | [setValue](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractMultiSelect.html#setValue-java.util.Set-)
+value | Object | [setValue](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractMultiSelect.html#setValue-java.lang.Object-)
 **from** | [AbstractListing](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/AbstractListing.html) |
 tabIndex | int | [setTabIndex](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractListing.html#setTabIndex-int-)
 **from** | [AbstractComponent](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/AbstractComponent.html) |
