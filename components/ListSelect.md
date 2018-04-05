@@ -1,6 +1,16 @@
 ## VaadinBuilder Component Documentation
 
-### Supported Field Properties for Key **list**
+### Properties not Available in Vaadin
+
+Properties || ` ` 
+----|----|----
+__Property__ | __Value Type__ | __Doc__
+uikey | String | unique key that identifies component in the builder component map, see [Specials](Special-Features)
+alignment | [Alignment](https://vaadin.com/api/com/vaadin/ui/Alignment.html) | if parent layout is an instance of [AbstractOrderedLayout](https://vaadin.com/api/com/vaadin/ui/AbstractOrderedLayout.html#setComponentAlignment-com.vaadin.ui.Component-com.vaadin.ui.Alignment-)
+gridPosition | [[int,int]](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-) | set component position if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html)
+gridPosition | [[int,int,int,int]](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-int-int-) | set component position if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html)
+
+### Supported Field Properties for Component Key **list**
 
 list || [ListSelect](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/ListSelect.html) 
 ----|----|----
@@ -13,8 +23,8 @@ valueChangeListener | [interface ValueChangeListener](https://vaadin.com/downloa
 itemCaptionGenerator | [interface ItemCaptionGenerator](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/ui/ItemCaptionGenerator.html) | [setItemCaptionGenerator](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractMultiSelect.html#setItemCaptionGenerator-com.vaadin.ui.ItemCaptionGenerator-)
 readOnly | boolean | [setReadOnly](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractMultiSelect.html#setReadOnly-boolean-)
 requiredIndicatorVisible | boolean | [setRequiredIndicatorVisible](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractMultiSelect.html#setRequiredIndicatorVisible-boolean-)
-value | interface java.util.Set | [setValue](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractMultiSelect.html#setValue-java.util.Set-)
 value | Object | [setValue](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractMultiSelect.html#setValue-java.lang.Object-)
+value | interface java.util.Set | [setValue](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractMultiSelect.html#setValue-java.util.Set-)
 **from** | [AbstractListing](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/AbstractListing.html) |
 tabIndex | int | [setTabIndex](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractListing.html#setTabIndex-int-)
 **from** | [AbstractComponent](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/AbstractComponent.html) |

@@ -1,6 +1,16 @@
 ## VaadinBuilder Component Documentation
 
-### Supported Field Properties for Key **slider**
+### Properties not Available in Vaadin
+
+Properties || ` ` 
+----|----|----
+__Property__ | __Value Type__ | __Doc__
+uikey | String | unique key that identifies component in the builder component map, see [Specials](Special-Features)
+alignment | [Alignment](https://vaadin.com/api/com/vaadin/ui/Alignment.html) | if parent layout is an instance of [AbstractOrderedLayout](https://vaadin.com/api/com/vaadin/ui/AbstractOrderedLayout.html#setComponentAlignment-com.vaadin.ui.Component-com.vaadin.ui.Alignment-)
+gridPosition | [[int,int]](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-) | set component position if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html)
+gridPosition | [[int,int,int,int]](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-int-int-) | set component position if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html)
+
+### Supported Field Properties for Component Key **slider**
 
 slider || [Slider](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/Slider.html) 
 ----|----|----
@@ -9,8 +19,8 @@ max | double | [setMax](https://vaadin.com/download/release/8.3/8.3.2/docs/api/c
 min | double | [setMin](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Slider.html#setMin-double-)
 orientation | SliderOrientation | [setOrientation](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Slider.html#setOrientation-com.vaadin.shared.ui.slider.SliderOrientation-)
 resolution | int | [setResolution](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Slider.html#setResolution-int-)
-value | Double | [setValue](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Slider.html#setValue-java.lang.Double-)
 value | Object | [setValue](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Slider.html#setValue-java.lang.Object-)
+value | Double | [setValue](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Slider.html#setValue-java.lang.Double-)
 **from** | [AbstractField](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/AbstractField.html) |
 valueChangeListener | [interface ValueChangeListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/data/HasValue.ValueChangeListener.html) | [addValueChangeListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractField.html#addValueChangeListener-com.vaadin.data.HasValue.ValueChangeListener-)
 readOnly | boolean | [setReadOnly](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractField.html#setReadOnly-boolean-)

@@ -1,5 +1,15 @@
 # VaadinBuilder Features Not Directly Derived From Vaadin Classes
 
+## Component Key
+VaadinBuilder internally stores all created components in a map.
+Their keys are set with the property uikey in the property map. 
+If no uikey is given, it will be automatically generated from component type and a
+sequential number (e.g. label1, label2, …). 
+Keys can get a prefix to easily distinguish between similar components in different UI areas (i.e. different tab pages).
+
+The method `getUiComponents()` gives access to the map of all components created
+with a VaadinBuilder. So each component can be referenced with its uikey.
+
 ## Subtree Element
 The subtree element supports building separate parts of a Vaadin UI in separate files.
 

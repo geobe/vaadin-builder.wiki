@@ -1,14 +1,24 @@
 ## VaadinBuilder Component Documentation
 
-### Supported Field Properties for Key **checkbox**
+### Properties not Available in Vaadin
+
+Properties || ` ` 
+----|----|----
+__Property__ | __Value Type__ | __Doc__
+uikey | String | unique key that identifies component in the builder component map, see [Specials](Special-Features)
+alignment | [Alignment](https://vaadin.com/api/com/vaadin/ui/Alignment.html) | if parent layout is an instance of [AbstractOrderedLayout](https://vaadin.com/api/com/vaadin/ui/AbstractOrderedLayout.html#setComponentAlignment-com.vaadin.ui.Component-com.vaadin.ui.Alignment-)
+gridPosition | [[int,int]](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-) | set component position if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html)
+gridPosition | [[int,int,int,int]](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-int-int-) | set component position if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html)
+
+### Supported Field Properties for Component Key **checkbox**
 
 checkbox || [CheckBox](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/CheckBox.html) 
 ----|----|----
 __Property__ | __Value Type__ | __Vaadin Doc__
 blurListener | [interface BlurListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/event/FieldEvents.BlurListener.html) | [addBlurListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/CheckBox.html#addBlurListener-com.vaadin.event.FieldEvents.BlurListener-)
 focusListener | [interface FocusListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/event/FieldEvents.FocusListener.html) | [addFocusListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/CheckBox.html#addFocusListener-com.vaadin.event.FieldEvents.FocusListener-)
-value | Boolean | [setValue](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/CheckBox.html#setValue-java.lang.Boolean-)
 value | Object | [setValue](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/CheckBox.html#setValue-java.lang.Object-)
+value | Boolean | [setValue](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/CheckBox.html#setValue-java.lang.Boolean-)
 **from** | [AbstractField](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/AbstractField.html) |
 valueChangeListener | [interface ValueChangeListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/data/HasValue.ValueChangeListener.html) | [addValueChangeListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractField.html#addValueChangeListener-com.vaadin.data.HasValue.ValueChangeListener-)
 readOnly | boolean | [setReadOnly](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractField.html#setReadOnly-boolean-)

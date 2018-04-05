@@ -1,6 +1,16 @@
 ## VaadinBuilder Component Documentation
 
-### Supported Field Properties for Key **date**
+### Properties not Available in Vaadin
+
+Properties || ` ` 
+----|----|----
+__Property__ | __Value Type__ | __Doc__
+uikey | String | unique key that identifies component in the builder component map, see [Specials](Special-Features)
+alignment | [Alignment](https://vaadin.com/api/com/vaadin/ui/Alignment.html) | if parent layout is an instance of [AbstractOrderedLayout](https://vaadin.com/api/com/vaadin/ui/AbstractOrderedLayout.html#setComponentAlignment-com.vaadin.ui.Component-com.vaadin.ui.Alignment-)
+gridPosition | [[int,int]](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-) | set component position if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html)
+gridPosition | [[int,int,int,int]](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-int-int-) | set component position if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html)
+
+### Supported Field Properties for Component Key **date**
 
 date || [DateField](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/DateField.html) 
 ----|----|----
@@ -22,8 +32,8 @@ rangeEnd | interface java.time.temporal.Temporal | [setRangeEnd](https://vaadin.
 rangeStart | interface java.time.temporal.Temporal | [setRangeStart](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractDateField.html#setRangeStart-java.time.temporal.Temporal-)
 resolution | Enum | [setResolution](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractDateField.html#setResolution-java.lang.Enum-)
 showISOWeekNumbers | boolean | [setShowISOWeekNumbers](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractDateField.html#setShowISOWeekNumbers-boolean-)
-value | interface java.time.temporal.Temporal | [setValue](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractDateField.html#setValue-java.time.temporal.Temporal-)
 value | Object | [setValue](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractDateField.html#setValue-java.lang.Object-)
+value | interface java.time.temporal.Temporal | [setValue](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractDateField.html#setValue-java.time.temporal.Temporal-)
 zoneId | ZoneId | [setZoneId](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractDateField.html#setZoneId-java.time.ZoneId-)
 **from** | [AbstractField](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/AbstractField.html) |
 valueChangeListener | [interface ValueChangeListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/data/HasValue.ValueChangeListener.html) | [addValueChangeListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractField.html#addValueChangeListener-com.vaadin.data.HasValue.ValueChangeListener-)
