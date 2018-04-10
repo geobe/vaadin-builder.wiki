@@ -2,9 +2,8 @@
 
 ### Properties Handled Specifically by VaadinBuilder
 
-Properties || ` ` 
+Property | Value Type| Doc 
 ----|----|----
-__Property__ | __Value Type__ | __Doc__
 uikey | String | unique key that identifies component in the builder component map, see [Specials](Special-Features)
 alignment | [Alignment](https://vaadin.com/api/com/vaadin/ui/Alignment.html) | [align component](https://vaadin.com/api/com/vaadin/ui/AbstractOrderedLayout.html#setComponentAlignment-com.vaadin.ui.Component-com.vaadin.ui.Alignment-) if parent layout is an instance of [AbstractOrderedLayout](https://vaadin.com/api/com/vaadin/ui/AbstractOrderedLayout.html)
 gridPosition | [int,int] | set component position if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html), see [GridLayout.addComponent()](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-)
@@ -21,9 +20,9 @@ focusListener | [interface FocusListener](https://vaadin.com/download/release/8.
 selectedTabChangeListener | [interface SelectedTabChangeListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/ui/TabSheet.SelectedTabChangeListener.html) | [addSelectedTabChangeListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/TabSheet.html#addSelectedTabChangeListener-com.vaadin.ui.TabSheet.SelectedTabChangeListener-)
 tab | [interface Component](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/ui/Component.html) | [addTab](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/TabSheet.html#addTab-com.vaadin.ui.Component-)
 closeHandler | [interface CloseHandler](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/ui/TabSheet.CloseHandler.html) | [setCloseHandler](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/TabSheet.html#setCloseHandler-com.vaadin.ui.TabSheet.CloseHandler-)
+selectedTab | [interface Component](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/ui/Component.html) | [setSelectedTab](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/TabSheet.html#setSelectedTab-com.vaadin.ui.Component-)
 selectedTab | int | [setSelectedTab](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/TabSheet.html#setSelectedTab-int-)
 selectedTab | [interface Tab](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/ui/TabSheet.Tab.html) | [setSelectedTab](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/TabSheet.html#setSelectedTab-com.vaadin.ui.TabSheet.Tab-)
-selectedTab | [interface Component](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/ui/Component.html) | [setSelectedTab](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/TabSheet.html#setSelectedTab-com.vaadin.ui.Component-)
 tabCaptionsAsHtml | boolean | [setTabCaptionsAsHtml](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/TabSheet.html#setTabCaptionsAsHtml-boolean-)
 tabIndex | int | [setTabIndex](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/TabSheet.html#setTabIndex-int-)
 tabsVisible | boolean | [setTabsVisible](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/TabSheet.html#setTabsVisible-boolean-)
