@@ -7,8 +7,8 @@ Properties || ` `
 __Property__ | __Value Type__ | __Doc__
 uikey | String | unique key that identifies component in the builder component map, see [Specials](Special-Features)
 alignment | [Alignment](https://vaadin.com/api/com/vaadin/ui/Alignment.html) | [align component](https://vaadin.com/api/com/vaadin/ui/AbstractOrderedLayout.html#setComponentAlignment-com.vaadin.ui.Component-com.vaadin.ui.Alignment-) if parent layout is an instance of [AbstractOrderedLayout](https://vaadin.com/api/com/vaadin/ui/AbstractOrderedLayout.html)
-gridPosition | [int,int] | [set component position](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-) if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html)
-gridPosition | [int,int,int,int] | [set component position](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-int-int-) if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html)
+gridPosition | [int,int] | set component position if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html), see [GridLayout.addComponent()](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-)
+gridPosition | [int,int,int,int] | set component position if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html), see [GridLayout.addComponent()](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-int-int-)
 
 ### Supported Field Properties for Component Key **grid**
 
@@ -28,8 +28,8 @@ itemClickListener | [interface ItemClickListener](https://vaadin.com/download/re
 selectionListener | [interface SelectionListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/event/selection/SelectionListener.html) | [addSelectionListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#addSelectionListener-com.vaadin.event.selection.SelectionListener-)
 sortListener | [interface SortListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/event/SortEvent.SortListener.html) | [addSortListener](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#addSortListener-com.vaadin.event.SortEvent.SortListener-)
 bodyRowHeight | double | [setBodyRowHeight](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setBodyRowHeight-double-)
-columnOrder | [java.lang.String] | [setColumnOrder](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setColumnOrder-java.lang.String...-)
 columnOrder | [com.vaadin.ui.Grid.Column] | [setColumnOrder](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setColumnOrder-com.vaadin.ui.Grid.Column...-)
+columnOrder | [java.lang.String] | [setColumnOrder](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setColumnOrder-java.lang.String...-)
 columnReorderingAllowed | boolean | [setColumnReorderingAllowed](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setColumnReorderingAllowed-boolean-)
 columnResizeMode | ColumnResizeMode | [setColumnResizeMode](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setColumnResizeMode-com.vaadin.shared.ui.grid.ColumnResizeMode-)
 columns | [java.lang.String] | [setColumns](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setColumns-java.lang.String...-)
@@ -46,8 +46,8 @@ heightByRows | double | [setHeightByRows](https://vaadin.com/download/release/8.
 heightMode | HeightMode | [setHeightMode](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setHeightMode-com.vaadin.shared.ui.grid.HeightMode-)
 rowHeight | double | [setRowHeight](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setRowHeight-double-)
 selectionMode | Grid | [setSelectionMode](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setSelectionMode-com.vaadin.ui.Grid.SelectionMode-)
-sortOrder | interface java.util.List | [setSortOrder](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setSortOrder-java.util.List-)
 sortOrder | GridSortOrderBuilder | [setSortOrder](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setSortOrder-com.vaadin.data.provider.GridSortOrderBuilder-)
+sortOrder | interface java.util.List | [setSortOrder](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setSortOrder-java.util.List-)
 styleGenerator | [interface StyleGenerator](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/ui/StyleGenerator.html) | [setStyleGenerator](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setStyleGenerator-com.vaadin.ui.StyleGenerator-)
 visible | boolean | [setVisible](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/Grid.html#setVisible-boolean-)
 **from** | [AbstractListing](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/AbstractListing.html) |

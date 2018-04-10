@@ -58,6 +58,7 @@ Key | Vaadin Component
 [textarea](TextArea) | [TextArea](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/TextArea.html)
 [richtext](RichTextArea) | [RichTextArea](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/RichTextArea.html)
 [date](DateField) | [DateField](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/DateField.html)
+[datetime](DateTimeField) | [DateTimeField](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/DateTimeField.html)
 [inlinedate](InlineDateField) | [InlineDateField](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/InlineDateField.html)
 [combo](ComboBox) | [ComboBox](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/ComboBox.html)
 [list](ListSelect) | [ListSelect](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/ListSelect.html)

@@ -7,8 +7,8 @@ Properties || ` `
 __Property__ | __Value Type__ | __Doc__
 uikey | String | unique key that identifies component in the builder component map, see [Specials](Special-Features)
 alignment | [Alignment](https://vaadin.com/api/com/vaadin/ui/Alignment.html) | [align component](https://vaadin.com/api/com/vaadin/ui/AbstractOrderedLayout.html#setComponentAlignment-com.vaadin.ui.Component-com.vaadin.ui.Alignment-) if parent layout is an instance of [AbstractOrderedLayout](https://vaadin.com/api/com/vaadin/ui/AbstractOrderedLayout.html)
-gridPosition | [int,int] | [set component position](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-) if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html)
-gridPosition | [int,int,int,int] | [set component position](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-int-int-) if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html)
+gridPosition | [int,int] | set component position if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html), see [GridLayout.addComponent()](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-)
+gridPosition | [int,int,int,int] | set component position if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html), see [GridLayout.addComponent()](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-int-int-)
 
 ### Supported Field Properties for Component Key **combo**
 
@@ -23,9 +23,9 @@ emptySelectionAllowed | boolean | [setEmptySelectionAllowed](https://vaadin.com/
 emptySelectionCaption | String | [setEmptySelectionCaption](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/ComboBox.html#setEmptySelectionCaption-java.lang.String-)
 itemCaptionGenerator | [interface ItemCaptionGenerator](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/ui/ItemCaptionGenerator.html) | [setItemCaptionGenerator](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/ComboBox.html#setItemCaptionGenerator-com.vaadin.ui.ItemCaptionGenerator-)
 itemIconGenerator | [interface IconGenerator](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/ui/IconGenerator.html) | [setItemIconGenerator](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/ComboBox.html#setItemIconGenerator-com.vaadin.ui.IconGenerator-)
-items | interface java.util.Collection | [setItems](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/ComboBox.html#setItems-java.util.Collection-)
-items | [java.lang.Object] | [setItems](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/ComboBox.html#setItems-T...-)
 items | interface java.util.stream.Stream | [setItems](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/ComboBox.html#setItems-java.util.stream.Stream-)
+items | [java.lang.Object] | [setItems](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/ComboBox.html#setItems-T...-)
+items | interface java.util.Collection | [setItems](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/ComboBox.html#setItems-java.util.Collection-)
 newItemHandler | [interface NewItemHandler](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/ui/ComboBox.NewItemHandler.html) | [setNewItemHandler](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/ComboBox.html#setNewItemHandler-com.vaadin.ui.ComboBox.NewItemHandler-)
 pageLength | int | [setPageLength](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/ComboBox.html#setPageLength-int-)
 placeholder | String | [setPlaceholder](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/ComboBox.html#setPlaceholder-java.lang.String-)

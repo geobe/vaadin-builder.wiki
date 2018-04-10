@@ -7,8 +7,8 @@ Properties || ` `
 __Property__ | __Value Type__ | __Doc__
 uikey | String | unique key that identifies component in the builder component map, see [Specials](Special-Features)
 alignment | [Alignment](https://vaadin.com/api/com/vaadin/ui/Alignment.html) | [align component](https://vaadin.com/api/com/vaadin/ui/AbstractOrderedLayout.html#setComponentAlignment-com.vaadin.ui.Component-com.vaadin.ui.Alignment-) if parent layout is an instance of [AbstractOrderedLayout](https://vaadin.com/api/com/vaadin/ui/AbstractOrderedLayout.html)
-gridPosition | [int,int] | [set component position](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-) if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html)
-gridPosition | [int,int,int,int] | [set component position](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-int-int-) if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html)
+gridPosition | [int,int] | set component position if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html), see [GridLayout.addComponent()](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-)
+gridPosition | [int,int,int,int] | set component position if parent container is an instance of [GridLayout](https://vaadin.com/api/com/vaadin/ui/GridLayout.html), see [GridLayout.addComponent()](https://vaadin.com/api/com/vaadin/ui/GridLayout.html#addComponent-com.vaadin.ui.Component-int-int-int-int-)
 
 ### Supported Field Properties for Component Key **twincol**
 
@@ -25,8 +25,8 @@ valueChangeListener | [interface ValueChangeListener](https://vaadin.com/downloa
 itemCaptionGenerator | [interface ItemCaptionGenerator](https://vaadin.com/download/release/8.3/8.3.2/docs/api/index.html?com/vaadin/ui/ItemCaptionGenerator.html) | [setItemCaptionGenerator](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractMultiSelect.html#setItemCaptionGenerator-com.vaadin.ui.ItemCaptionGenerator-)
 readOnly | boolean | [setReadOnly](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractMultiSelect.html#setReadOnly-boolean-)
 requiredIndicatorVisible | boolean | [setRequiredIndicatorVisible](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractMultiSelect.html#setRequiredIndicatorVisible-boolean-)
-value | Object | [setValue](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractMultiSelect.html#setValue-java.lang.Object-)
 value | interface java.util.Set | [setValue](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractMultiSelect.html#setValue-java.util.Set-)
+value | Object | [setValue](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractMultiSelect.html#setValue-java.lang.Object-)
 **from** | [AbstractListing](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/AbstractListing.html) |
 tabIndex | int | [setTabIndex](https://vaadin.com/download/release/8.3/8.3.2/docs/api/com/vaadin/ui/AbstractListing.html#setTabIndex-int-)
 **from** | [AbstractComponent](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/AbstractComponent.html) |
