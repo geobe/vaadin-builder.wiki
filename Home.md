@@ -1,28 +1,31 @@
 
-## VaadinBuilder Component Index
+## VaadinBuilder Documentation
+A comprehensive [VaadinBuilder tutorial](https://www.georgbeier.de/docs-and-howtos/vaadin_builder_doc)
+is maintained on an external website.
 
-VaadinBuilder components **are** Vaadin components (with one exception)! 
-They are just constructed and parametrized declaratively. 
-They are pooled in VaadinBuilder into two groups, containers 
+### VaadinBuilder Component Index
+
+VaadinBuilder pseudo-methods create a tree of Vaadin components. 
+Components are constructed and parametrized declaratively. 
+Component creation methods in VaadinBuilder are organized in two groups, containers 
 (aka [Layout Components](https://vaadin.com/docs/v8/framework/layout/layout-overview.html) )
-and fields (aka [Server-Side Components](https://vaadin.com/docs/v8/framework/components/components-overview.html)).
+and fields (aka [Server-Side Components](https://vaadin.com/docs/v8/framework/components/components-overview.html)), including menues.
 
-A special component is `subtree`. It is used to include a whole component
-subtree that is defined in a separate class.
+A special pseudo-method is `subtree`. It is used to include a whole component
+subtree that is typically constructed in a separate class.
 
-Alignment properties [are handled differently](Special-Features) to Vaadin.
-And you can also add additional components to the builder using its 
+Additional components can also be added to the builder using its 
 [addCustomContainer()](https://geobe.github.io/vaadin-builder-doc/index.html?de/geobe/util/vaadin/builder/VaadinBuilder.html)
 and
 [addCustomField()](https://geobe.github.io/vaadin-builder-doc/index.html?de/geobe/util/vaadin/builder/VaadinBuilder.html) methods.
 
-### Subtree Component
+#### Subtree Component
 
-Key | Class Documentation
-----|----
-[subtree](Subtree)| [SubTree](https://geobe.github.io/vaadin-builder-doc/index.html?de/geobe/util/vaadin/builder/SubTree.html)
+Key | Class Documentation | Tutorial
+----|----|----
+[subtree](Subtree)| [SubTree](https://geobe.github.io/vaadin-builder-doc/index.html?de/geobe/util/vaadin/builder/SubTree.html)|[SubTree.groovy](https://www.georgbeier.de/docs-and-howtos/vaadin_builder_doc/#subtree)
 
-### Layout Components
+#### Layout Components
 
 Key | Vaadin Component
 ----|----
@@ -42,7 +45,7 @@ Key | Vaadin Component
 [csslayout](CssLayout) | [CssLayout](https://vaadin.com/download/release/8.3/8.3.2/docs/api//index.html?com/vaadin/ui/CssLayout.html)
 
 
-### Field Components
+#### Field Components
 
 Key | Vaadin Component
 ----|----
